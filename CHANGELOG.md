@@ -7,6 +7,22 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased] — Next Release
 
+### Security
+
+- Updated `dnspython` to 2.9.2 and `follow-redirects` to 1.16.2.
+- Updated the frontend development dependencies `minimatch` to 11.0.12
+  and `cross-spawn` to 7.1.2.
+
+### Changed
+
+- Updated the backend and frontend dependency groups and the pinned
+  `github/codeql-action` and `actions/setup-node` workflow actions.
+
+### Fixed
+
+- Pinned scikit-learn to 1.9.1, the version used to serialize the bundled
+  Random Forest model, so clean installs can load it.
+
 ### Roadmap (Low Priority)
 
 This section collects all planned but not yet implemented features.

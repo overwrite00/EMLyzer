@@ -141,7 +141,7 @@ All dependencies are installed **automatically** during first run via `start.bat
 - **python-whois** (0.9.4+) — WHOIS lookups for domain age
 
 ### 🧠 Machine Learning & NLP
-- **scikit-learn** (1.5.0+) — Random Forest phishing classifier
+- **scikit-learn** (1.9.1) — Version used to serialize the bundled Random Forest phishing classifier
 - **langdetect** (1.0.9+) — Automatic language detection
 
 ### 🔗 External Integrations
