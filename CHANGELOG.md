@@ -18,6 +18,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Updated the backend and frontend dependency groups and the pinned
   `github/codeql-action` and `actions/setup-node` workflow actions.
 
+### Fixed
+
+- Pinned scikit-learn to 1.9.1, the version used to serialize the bundled
+  Random Forest model, so clean installs can load it.
+
 ### Roadmap (Low Priority)
 
 This section collects all planned but not yet implemented features.

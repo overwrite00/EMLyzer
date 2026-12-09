@@ -6,7 +6,6 @@
 # Installazione:
 #   pip install -r requirements_optional.txt
 #
-# Queste dipendenze abilitano il classificatore bayesiano nel modulo NLP
-# (funzionalita' prevista nella roadmap, non ancora attiva nel core).
+# Il modello Random Forest distribuito è serializzato con questa versione.
 
-scikit-learn>=1.9.1
+scikit-learn==1.9.1

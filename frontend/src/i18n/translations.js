@@ -171,8 +171,8 @@ export const translations = {
   "body.nlp_label_unknown":     { it: "Sconosciuto", en: "Unknown" },
   "body.nlp_section":           { it: "Analisi NLP", en: "NLP Analysis" },
   "body.nlp_unavailable":       {
-    it: "scikit-learn non installato — installa con: pip install scikit-learn",
-    en: "scikit-learn not installed — install with: pip install scikit-learn",
+    it: "Classificatore NLP non disponibile. Installa le dipendenze con pip install -r backend/requirements_optional.txt",
+    en: "NLP classifier unavailable. Install its dependencies with pip install -r backend/requirements_optional.txt",
   },
   "body.nlp_top_features": { it: "Feature principali", en: "Top features" },
 
