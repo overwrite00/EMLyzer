@@ -10,11 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.21.0",
-    "lucide-react": "^1.63.0",
+    "axios": "^1.23.0",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.5"
+    "react-router-dom": "^7.18.8"
   },
   "overrides": {
     "follow-redirects": "1.16.2",
