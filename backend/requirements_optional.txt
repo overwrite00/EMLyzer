@@ -8,4 +8,4 @@
 #
 # Il modello Random Forest distribuito è serializzato con questa versione.
 
-scikit-learn==1.9.1
+scikit-learn==1.10.0

@@ -3,14 +3,14 @@
 # Versioni pinnate per riproducibilità
 
 # Web framework
-fastapi==0.165.0
+fastapi==0.170.1
 pydantic==2.14.4
-pydantic-settings==2.16.3
-uvicorn[standard]==0.54.0
-python-multipart==0.0.34
+pydantic-settings==2.16.4
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
 
 # Email parsing
-mail-parser==4.12.0
+mail-parser==4.19.0
 python-oxmsg==0.0.2
 beautifulsoup4==4.15.0
 
@@ -23,7 +23,7 @@ tldextract==5.4.0
 dnspython==2.9.2
 python-whois==0.9.6
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
 
 # File type detection (pure Python, no libmagic)
 filetype==1.2.0
@@ -33,7 +33,7 @@ python-docx==1.2.0
 
 # Database (SQLAlchemy >= 2.0.36 richiesto per Python 3.13+)
 # L'extra [asyncio] installa greenlet, non più dipendenza di default da SQLAlchemy 2.1
-sqlalchemy[asyncio]==2.1.9
+sqlalchemy[asyncio]==2.1.10
 aiosqlite==0.22.1
 
 # Security / sanitization
@@ -46,10 +46,10 @@ defusedxml==0.7.1
 pytest==9.2.0
 pytest-asyncio==1.5.0
 httpx==0.29.0
-coverage==7.17.5
+coverage==7.18.1
 
 # Language detection
 langdetect==1.0.9
 
 # NLP: il modello Random Forest distribuito è serializzato con questa versione.
-scikit-learn==1.9.1
+scikit-learn==1.10.0
